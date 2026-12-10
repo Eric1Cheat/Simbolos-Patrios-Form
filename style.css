@@ -1,0 +1,134 @@
+body {
+  font-family: Arial, sans-serif;
+  background-image: url("fondo.jpg"); /* pon aquí el nombre de tu imagen */
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  margin: 0;
+  padding: 0;
+  color: #222;
+}
+
+header {
+  background-color: rgba(0, 30, 90, 0.85);
+  color: white;
+  text-align: center;
+  padding: 30px 15px;
+}
+
+.contenido {
+  background-color: rgba(255, 255, 255, 0.9);
+  max-width: 800px;
+  margin: 30px auto;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+h2 {
+  color: #002868;
+  border-bottom: 2px solid #d21034;
+  padding-bottom: 5px;
+}
+
+img {
+  width: 100%;
+  max-width: 300px;
+  display: block;
+  margin: 10px auto;
+  border-radius: 6px;
+}
+
+.boton-audio {
+  background-color: #d21034;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  font-size: 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.boton-audio:hover {
+  background-color: #a80d29;
+}
+
+.video {
+  text-align: center;
+  margin: 20px 0;
+}
+
+iframe {
+  width: 100%;
+  max-width: 560px;
+  height: 315px;
+  border: none;
+}
+
+footer {
+  text-align: center;
+  padding: 15px;
+  background-color: rgba(0, 0, 0, 0.8);
+  color: white;
+}
+
+input[type="datetime-local"] {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 15px;
+    background-color: white;
+    color: #333;
+    outline: none;
+}
+
+input[type="datetime-local"]:focus {
+    border-color: #007bff;
+}
+/* ===== Formulario de acceso ===== */
+.form-acceso { display: flex; flex-direction: column; gap: 14px; }
+.campo { display: flex; flex-direction: column; gap: 4px; }
+.campo label { font-weight: bold; color: #002868; }
+.campo input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 15px;
+  width: 100%;
+  box-sizing: border-box;
+}
+.campo input:focus { border-color: #002868; outline: 2px solid rgba(0, 40, 104, 0.2); }
+.campo input.invalido { border-color: #d21034; background: #fff5f6; }
+.campo input.valido { border-color: #2e8b57; }
+.error { color: #d21034; min-height: 1em; font-size: 13px; }
+.ayuda { color: #666; font-size: 12px; }
+.clave-wrap { position: relative; }
+.ver-clave {
+  position: absolute; right: 6px; top: 50%; transform: translateY(-50%);
+  background: none; border: none; cursor: pointer; font-size: 18px;
+}
+.mensaje { padding: 0; border-radius: 6px; font-size: 14px; }
+.mensaje.error-msg { padding: 10px; background: #fdeaec; color: #a80d29; border: 1px solid #d21034; }
+.mensaje.ok-msg { padding: 10px; background: #e8f5ee; color: #1d6b41; border: 1px solid #2e8b57; }
+.boton-ingresar { width: 100%; }
+.sesion-info { margin-top: 10px; font-size: 14px; }
+.sesion-info button {
+  margin-left: 8px; background: transparent; color: white;
+  border: 1px solid white; padding: 4px 10px; border-radius: 5px; cursor: pointer;
+}
+.sesion-info button:hover { background: rgba(255, 255, 255, 0.2); }
+
+/* ===== Pestañas y extras del acceso ===== */
+html.cargando body { visibility: hidden; }
+[hidden] { display: none !important; }
+.tabs { display: flex; gap: 8px; margin-bottom: 10px; }
+.tab {
+  flex: 1; padding: 10px; border: 1px solid #002868; background: white;
+  color: #002868; border-radius: 6px; cursor: pointer; font-size: 15px;
+}
+.tab.activa { background: #002868; color: white; }
+.enlace {
+  background: none; border: none; color: #002868; text-decoration: underline;
+  cursor: pointer; text-align: left; padding: 0; font-size: 14px;
+}
+.boton-ingresar:disabled { opacity: 0.6; cursor: wait; }
