@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es" class="cargando">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Símbolos Patrios de Panamá</title>
+<link rel="shortcut icon" href="imagenes/197590.png" type="image/x-icon">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="anim.js" defer></script>
+<script type="module" src="auth-guard.js"></script>
+</head>
+<body>
+<div class="progreso"></div>
+<nav><div class="enlaces"><a href="#bandera">Bandera</a><a href="#escudo">Escudo</a><a href="#pollera">Pollera</a><a href="#flor">Flor</a><a href="#balboa">Balboa</a><a href="#himno">Himno</a><a href="#fechas">Fechas</a><a href="#video">Video</a></div>
+  <div class="sesion-info"><span id="usuarioActivo"></span><button type="button" id="cerrarSesion">Cerrar sesión</button></div></nav>
+
+<header class="hero">
+  <div class="hero-texto">
+    <h1>Símbolos Patrios de Panamá</h1>
+    <p>La historia de un país contada por su bandera, su escudo, su canto y su naturaleza.</p>
+    <a class="boton-audio" href="#bandera">Comenzar el recorrido</a>
+    <input type="datetime-local" id="fecha" name="fecha">
+  <script>
+    const fecha = new Date();
+
+    fecha.setMinutes(fecha.getMinutes() - fecha.getTimezoneOffset());
+
+    document.getElementById("fecha").value = fecha.toISOString().slice(0, 16);
+</script>
+  </div>
+  <div class="asta"><div class="bandera" role="img" aria-label="Bandera de Panamá ondeando"></div></div>
+</header>
+
+<main>
+  <section class="simbolo reveal" id="bandera">
+    <figure class="tilt"><img src="imagenes/bandera.webp" alt="Bandera Nacional de Panamá"></figure>
+    <div class="texto">
+      <h2>Bandera Nacional de Panamá</h2>
+      <p>La bandera nacional de Panamá fue diseñada por Manuel Encarnación Amador y confeccionada en secreto por María Ossa de Amador la noche del 1 de noviembre de 1903, poco antes de la separación del país de Colombia.  Su creación surgió tras el rechazo al prototipo propuesto por Philippe Bunau-Varilla, el cual era considerado una copia inadecuada de la bandera de Estados Unidos.</p>
+      <dl><div><dt>Azul</dt><dd>Representa al Partido Conservador.</dd></div><div><dt>Rojo</dt><dd>Representa al Partido Liberal.</dd></div><div><dt>Blanco</dt><dd>La paz entre ambos.</dd></div><div><dt>Estrellas</dt><dd>La azul, pureza y honestidad; la roja, autoridad y ley.</dd></div></dl>
+      
+    </div>
+  </section>
+
+  <section class="simbolo reveal" id="escudo">
+    <figure class="tilt"><img src="imagenes/escudo.webp" alt="Escudo Nacional de Panamá"></figure>
+    <div class="texto">
+      <h2>Escudo Nacional de Panamá</h2>
+      <p>El Escudo de Armas de la República de Panamá fue ideado por Nicanor Villalaz Lamela e interpretado artísticamente por Max Lemm Bielert.  Fue adoptado oficialmente mediante la Ley 64 del 4 de junio de 1904, tras la separación de Panamá de Colombia.</p>
+      <dl><div><dt>Lema</dt><dd>Pro Mundi Beneficio: «por el beneficio del mundo».</dd></div><div><dt>Águila</dt><dd>Símbolo de soberanía.</dd></div><div><dt>Centro</dt><dd>El istmo con sus mares, el sol y la luna.</dd></div></dl>
+      
+    </div>
+  </section>
+
+  <section class="simbolo reveal" id="pollera">
+    <figure class="tilt"><img src="imagenes/pollera_320x240.webp" alt="Pollera Nacional de Panamá"></figure>
+    <div class="texto">
+      <h2>Pollera Nacional de Panamá</h2>
+      <p>La pollera panameña es el traje típico nacional de la mujer panameña, reconocido internacionalmente como una de las vestimentas más costosas y elaboradas del mundo.  Consta de dos piezas principales: la camisa (blusa de cuello ancho con arandelas y mangas) y el pollerón (falda de amplio vuelo), ambas confeccionadas a mano con telas finas y adornadas con labores (bordados, talco, zurcida o punto de cruz). </p>
+      <dl><div><dt>De gala</dt><dd>Se luce con tembleques en el cabello y joyas de oro.</dd></div><div><dt>Dónde verla</dt><dd>En el Desfile de las Mil Polleras, en Las Tablas.</dd></div></dl>
+      
+    </div>
+  </section>
+
+  <section class="simbolo reveal" id="flor">
+    <figure class="tilt"><img src="imagenes/peristeria-elata-peristeria-la-foresta-orchids-699580.webp" alt="Flor del Espíritu Santo"></figure>
+    <div class="texto">
+      <h2>Flor del Espíritu Santo</h2>
+      <p>La Flor del Espíritu Santo (Peristeria elata) es la flor nacional de Panamá, declarada tal mediante la Ley 46 del 21 de octubre de 1980.  Pertenece a la familia de las orquídeas y se caracteriza por sus pétalos de color marfil intenso que forman una figura que asemeja a una paloma blanca, símbolo del Espíritu Santo en la fe cristiana.</p>
+      <dl><div><dt>Hábitat</dt><dd>Bosques húmedos de Panamá.</dd></div><div><dt>Cuidado</dt><dd>Está en peligro, por eso se protege su recolección.</dd></div></dl>
+      
+    </div>
+  </section>
+
+  <section class="simbolo reveal" id="balboa">
+    <figure class="tilt"><img src="imagenes/Balboa_moneda.webp" alt="El Balboa Panameño"></figure>
+    <div class="texto">
+      <h2>El Balboa Panameño</h2>
+      <p>El balboa panameño (PAB, símbolo B/.) es la moneda oficial de Panamá, establecida en 1904 mediante la Ley 84 del 28 de junio, un año después de la independencia de Colombia.  Lleva el nombre del explorador español Vasco Núñez de Balboa, primer europeo en avistar el Océano Pacífico desde el istmo en 1513. </p>
+      <dl><div><dt>Paridad</dt><dd>Un balboa equivale a un dólar estadounidense.</dd></div><div><dt>En la calle</dt><dd>Circulan monedas panameñas y billetes de dólar.</dd></div></dl>
+      
+    </div>
+  </section>
+
+  <section class="simbolo reveal" id="himno">
+    <figure class="tilt"><img src="imagenes/himno.webp" alt="Himno Nacional de Panamá"></figure>
+    <div class="texto">
+      <h2>Himno Nacional de Panamá</h2>
+      <p>La música del himno nació como el "Himno Istmeño", una canción escolar compuesta por Santos Jorge hacia 1893, con letra de Juan Agustín Torres, entonces secretario de Instrucción Pública del Departamento de Panamá (aún parte de Colombia).  El Himno Istmeño ganó popularidad entre los escolares y el público general.</p>
+      <dl><div><dt>Letra oficial</dt><dd>Jerónimo de la Ossa.</dd></div><div><dt>Música</dt><dd>Santos Jorge.</dd></div></dl>
+      <button class="boton-audio" onclick="document.getElementById('audioHimno').play()">▶ Escuchar el Himno</button>
+  <audio id="audioHimno" controls>
+    <source src="https://www.mingob.gob.pa/simbolosdelanacion/wp-content/uploads/sites/24/2021/08/HIMNO_SINFONICO_INST.mp3" type="audio/mpeg">
+  </audio>
+    </div>
+  </section>
+
+  <section class="fechas" id="fechas"><h2>Noviembre, mes de la patria</h2><ol><li class="reveal"><strong>3 de noviembre</strong><span>1903</span><p>Separación de Panamá de Colombia.</p></li><li class="reveal"><strong>4 de noviembre</strong><span>Cada año</span><p>Día de los Símbolos Patrios.</p></li><li class="reveal"><strong>5 de noviembre</strong><span>1903</span><p>Colón consolida la separación.</p></li><li class="reveal"><strong>10 de noviembre</strong><span>1821</span><p>Primer Grito de Independencia en La Villa de Los Santos.</p></li><li class="reveal"><strong>28 de noviembre</strong><span>1821</span><p>Independencia de Panamá de España.</p></li></ol></section>
+  <section class="reveal" id="video"><h2>Video sobre los Símbolos Patrios</h2><div class="video">
+    <iframe src="https://www.youtube.com/embed/51HyFPtPfZI" title="Símbolos Patrios de Panamá" allowfullscreen></iframe>
+  </div></section>
+</main>
+
+<footer>
+  <p class="marca">Símbolos Patrios de Panamá</p>
+  <p>Proyecto hecho por Osdali Arias, Zulay Gil y Eric González</p>
+</footer>
+</body>
+</html>

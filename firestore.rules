@@ -1,0 +1,25 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Perfil: cada usuario solo puede crear y leer el suyo
+    match /usuarios/{uid} {
+      allow read: if request.auth != null && request.auth.uid == uid;
+      allow create: if request.auth != null
+                    && request.auth.uid == uid
+                    && request.resource.data.keys().hasOnly(['nombre','apellido','cedula','correo','creado'])
+                    && request.resource.data.nombre is string
+                    && request.resource.data.apellido is string
+                    && request.resource.data.cedula is string;
+      allow update, delete: if false;
+    }
+
+    // Cédulas únicas: solo se puede crear si no existe (un "update" queda bloqueado)
+    match /cedulas/{cedula} {
+      allow create: if request.auth != null
+                    && request.resource.data.keys().hasOnly(['uid'])
+                    && request.resource.data.uid == request.auth.uid;
+      allow read, update, delete: if false;
+    }
+  }
+}
